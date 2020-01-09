@@ -12,4 +12,4 @@ __TOC__
 
 == Insights ==
 
-{{CC-BY}}
+{CC-BY}
