@@ -8,7 +8,7 @@ __TOC__
 
 == Journal Entries ==
 
-* Journal Entry 1 -
+* [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Entry-1.-Docker Entry 1]
 
 == Insights ==
 
