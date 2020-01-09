@@ -12,4 +12,3 @@ __TOC__
 
 == Insights ==
 
- {{Cc-by-sa-4.0|Attribution details}}
