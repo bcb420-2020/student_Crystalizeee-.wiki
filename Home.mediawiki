@@ -3,7 +3,7 @@ __TOC__
 == My info ==
 
 * <B> Name </B>: Dong Hoon Han
-* <B> Github Handler </B>: Crystalizee
+* <B> Github Handler </B>: Crystalizeee
 * [https://github.com/bcb420-2020/student_Crystalizeee-/ Link to the Course Repo]
 
 == Journal Entries ==
