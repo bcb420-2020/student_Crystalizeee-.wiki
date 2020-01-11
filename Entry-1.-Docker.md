@@ -1,7 +1,11 @@
-# Setting bcb420 Docker
+# Setting up bcb420 Docker
 
 ##### Objective: Set up bcb420 docker
+
 ##### Time Expected: 2h/ Time Taken: 2h
+
+##### Progress
+
 
 Already had docker on my computer. Edited the docker script provided under General_Course_Info to R version of 3.71, and ran this script using the following command on bash.
 
