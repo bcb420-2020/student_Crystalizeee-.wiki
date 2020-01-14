@@ -11,6 +11,7 @@
 
 ### Progress
 <B> R Basics </B>
+* Basic Functions
 ```R
 library() # lists the packages installed on computer
 search() # shows which packages are currently loaded
@@ -23,13 +24,14 @@ data(aaindex, package = "seqinr") # loads aaindex dataset
 ?aaindex # List of 544 physicochemical and biological properties for the 20 amino-acids
 ```
 * [CRAN Task Views](https://cran.r-project.org/web/views/) allow us to check which packages are available under different themes, such as Bayesian Inference, Finance, Genetics, and many more.
+* After a new R session (process) is started, from the project's main directory, the .RProfile is sourced, the .RData is loaded, the .RHistory file is loaded into the RStudio History panel, and current working directory is set to the project's directory. [<sup>1</sup>](#References)
 
 
 
 ***
 
 <B> Bioinformatics Basics </B>
-#### 1. Abstractions for Bioinformatics [<sup>1</sup>](#References)
+#### 1. Abstractions for Bioinformatics
 * Abstract biology so that it is computable, although beware that abstraction is not biology
   * Example: Theoretical physicists modelling tie tying as persistent random walks on a triangular lattice. Because now steps of tie tying are random walks on a triangular lattice, we can come up with additional rules to compute properties.
   * To make biology computable, need to rigorously define the system of objects and their categories and relationships (i.e. what people are doing in gene ontology)
@@ -41,3 +43,4 @@ data(aaindex, package = "seqinr") # loads aaindex dataset
 Most of this unit was a repeat from BCH441 I took last semester.
 
 ### References
+1. RStudio Support. (2019, December 26). Using Projects. Retrieved from https://support.rstudio.com/hc/en-us/articles/200526207-Using-Projects. 
