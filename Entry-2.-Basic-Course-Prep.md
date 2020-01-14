@@ -12,7 +12,7 @@
 #### 1. Notes on Plagiarism Unit 
 * Full disclosure policy on where you got your data, idea, codes, which does not mean you cannot get good data/codes/ideas from other sources. 
 * Great value in finding how others have addressed a problem, as long as this process of integrating other's work into your work is transparent
-* Practicing APA style citation in Github markdown language.[<sup>1</sup>](###References)
+* Practicing APA style citation in Github markdown language.[<sup>1</sup>](Entry-2.-Basic-Course-Prep###References)
 * Do not reuse previous materials
 
 #### 2. Notes on Data Backups, Netiquette, Technical Qs, & Information Sources for Bioinformatics
