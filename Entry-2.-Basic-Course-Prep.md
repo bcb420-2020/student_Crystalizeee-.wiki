@@ -27,7 +27,7 @@
 * Share if their answers were of a help to you! Or if it somehow didn't work out.
 
 <B> Technical Questions </B>
-* Minimal Working Examples[<sup>2</sup>](###References)
+* Minimal Working Examples[<sup>2</sup>](https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Entry-2.-Basic-Course-Prep#references)
   * <B>Minimal</B>
       * Restart from scratch -> Create a new program adding only what is necessary to see the problem. Use simple descriptive names for functions and variables, not from your existing code
       * Divide & Conqueror -> If you don't know what the source of the problem is, start removing code a bit at a time until the problem disappears - then add the last part back
