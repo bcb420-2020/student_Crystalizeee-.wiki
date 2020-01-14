@@ -44,6 +44,6 @@
     * Involves abstraction
 * [Nucleic Acids Research Journal (NAR)](https://academic.oup.com/nar)
 
-### References
+###References
 1. Steipe, B., & Isserlin, R. (n.d.). BCB420 - Computational System Biology. Retrieved from https://bcb420-2020.github.io/General_course_prep/plagiarism.html. 
 2. How to create a Minimal, Reproducible Example - Help Center. (n.d.). Retrieved from https://stackoverflow.com/help/minimal-reproducible-example. 
