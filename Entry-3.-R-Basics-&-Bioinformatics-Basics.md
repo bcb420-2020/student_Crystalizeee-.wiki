@@ -11,7 +11,7 @@
 
 ### Progress
 <B> R Basics </B>
-```
+```R
 library() # lists the packages installed on computer
 search() # shows which packages are currently loaded
 browseVignette(package = "name") # to view the vignette associated with the package
