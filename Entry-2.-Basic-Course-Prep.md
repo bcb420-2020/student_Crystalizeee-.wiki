@@ -5,7 +5,7 @@
 ### Time
 * Date: 1/13
 * Time Expected: 1h
-* Time Taken: 
+* Time Taken: 2h
 
 ### Progress
 
