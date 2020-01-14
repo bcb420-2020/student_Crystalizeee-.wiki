@@ -43,6 +43,11 @@
   * Modelling Biology from the framework of simple fundamental principles that leads to precise, confident predictions
     * Involves abstraction
 * [Nucleic Acids Research Journal (NAR)](https://academic.oup.com/nar)
+  * [Current DB issue is 48](https://academic.oup.com/nar/issue/48/D1)
+  * [Current Web server issue is 47](https://academic.oup.com/nar/issue/47/W1)
+
+### Conclusion
+Most of this unit was a repeat from BCH441 I took last semester.
 
 ### References
 1. Steipe, B., & Isserlin, R. (n.d.). BCB420 - Computational System Biology. Retrieved from https://bcb420-2020.github.io/General_course_prep/plagiarism.html. 
