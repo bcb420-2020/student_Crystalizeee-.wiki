@@ -22,10 +22,12 @@ ls("package:seqinr") # lists all the functions in seqinr when loaded
 data(package="seqinr") # lists all the data set in seqinr package
 data(aaindex, package = "seqinr") # loads aaindex dataset
 ?aaindex # List of 544 physicochemical and biological properties for the 20 amino-acids
+getwd() # get current working directory
+setwd() # set working directory
 ```
 * [CRAN Task Views](https://cran.r-project.org/web/views/) allow us to check which packages are available under different themes, such as Bayesian Inference, Finance, Genetics, and many more.
 * After a new R session (process) is started, from the project's main directory, the .RProfile is sourced, the .RData is loaded, the .RHistory file is loaded into the RStudio History panel, and current working directory is set to the project's directory. [<sup>1</sup>](#References)
-
+* You can clone a new git project under `File -> New Project`
 
 
 ***
