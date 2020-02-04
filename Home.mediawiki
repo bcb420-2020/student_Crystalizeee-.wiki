@@ -4,6 +4,7 @@ __TOC__
 
 * <B> Name </B>: Dong Hoon Han
 * <B> Github Handler </B>: Crystalizeee
+* <B> Program  </B>: Immunology
 * [https://github.com/bcb420-2020/student_Crystalizeee-/ Link to the Course Repo]
 * [https://github.com/bcb420-2020/General_Course_Info/wiki#Preparatory_Materials_and_Prerequisites General Course Info]
 
