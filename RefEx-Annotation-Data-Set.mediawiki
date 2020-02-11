@@ -35,35 +35,36 @@ Not much to do
 <hr>
 
 
-<font size = 20>'''Procedure/Progress''' </font>
+<font size = 30>'''Procedure/Progress''' </font>
 
-== 1. What is RefEx? ==
+=== 1. What is RefEx? ===
 
 It is a database on the web that allows for examining expression profiles of unfamiliar genes in normal body tissues, cells and cell lines based on actual measurement data.
 
 Also allows us to search for tissue-specific genes and differences in gene expression levels related to differences in experimental methods.
 
-==2. When and where was it published? ==
+===2. When and where was it published? ===
 
 It was published by RIKEN in Japan, and on August 29th 2017
 
-==3. Is this DB regularly updated?==
+===3. Is this DB regularly updated?===
 
 I am not too sure even after many searches. It seems like it is being updated, although I am not too sure about the funding status of this project.
 
-==4. Where to find the data/How is the data formatted and released?  ==
+===4. Where to find the data/How is the data formatted and released?  ===
 
 After you search for the genes, you can download a tab separated text file that gives you the tissue specificity of the genes.
 
-==5.What identifiers are associated with these annotations? ==
+===5.What identifiers are associated with these annotations? ===
 
 Refseq ID, Gene ID, Unigene ID, Probe set ID, Ensembl ID, GTEx ID
 
 <hr>
-<font size = 10>'''Conclusion/Results''' </font>
+<b><font size = 30>'''Conclusion/Results''' </font></b>
 
+* To be honest, I do not think this DB is good enough. Expression Atlas is a better alternative presented by EBI.
 
-To be honest, I do not think this DB is good enough. Expression Atlas is a better alternative presented by EBI.
+<hr>
 
 
 <font size = "4">'''References'''</font>
