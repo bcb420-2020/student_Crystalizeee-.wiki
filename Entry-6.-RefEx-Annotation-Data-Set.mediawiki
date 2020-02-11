@@ -39,7 +39,7 @@ Not much to do
 
 === 1. What is RefEx? ===
 
-It is a database on the web that allows for examining expression profiles of unfamiliar genes in normal body tissues, cells and cell lines based on actual measurement data.
+It is a database on the web that allows for examining expression profiles of unfamiliar genes in normal body tissues, cells and cell lines based on actual measurement data. <ref> Ono, H., Ogasawara, O., Okubo, K., & Bono, H. (2017, August 29). RefEx, a reference gene expression dataset as a web tool for the functional analysis of genes. Retrieved from https://www.nature.com/articles/sdata2017105 </ref>
 
 Also allows us to search for tissue-specific genes and differences in gene expression levels related to differences in experimental methods.
 
