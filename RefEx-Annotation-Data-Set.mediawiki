@@ -5,19 +5,19 @@ __TOC__
 <div style="font-size:100%;">
 <div class = "time-estimate">
 '''Time estimated:''' 
-3h;   
+1h;   
 '''taken:'''
-3h;   
+1h;   
 '''start & end date:'''
 2020-02-11
 '''reason: '''
-Lots to do
+Not much to do
 </div>
 <hr>
 <!-- ============================  -->
 
 
-<font size = 5> <b>Objectives:</b><br /> </font>
+<font size = 10> <b>Objectives:</b><br /> </font>
 * Find an annotation data set excluding GO and Reactome for human genes
 * Record this annotation source in the journal and to the list of annotation sources on the student wiki.
 * Find out the following information
@@ -35,7 +35,7 @@ Lots to do
 <hr>
 
 
-<font size = 5>'''Procedure/Progress''' </font>
+<font size = 10>'''Procedure/Progress''' </font>
 
 == 1. What is RefEx? ==
 
@@ -51,7 +51,7 @@ It was published by RIKEN in Japan, and on August 29th 2017
 
 I am not too sure even after many searches. It seems like it is being updated, although I am not too sure about the funding status of this project.
 
-==4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)/How is the data formatted and released? Does it exist in some sort of standard file format? ==
+==4. Where to find the data/How is the data formatted and released?  ==
 
 After you search for the genes, you can download a tab separated text file that gives you the tissue specificity of the genes.
 
@@ -60,7 +60,7 @@ After you search for the genes, you can download a tab separated text file that 
 Refseq ID, Gene ID, Unigene ID, Probe set ID, Ensembl ID, GTEx ID
 
 <hr>
-<font size = 5>'''Conclusion/Results''' </font>
+<font size = 10>'''Conclusion/Results''' </font>
 
 To be honest, I do not think this DB is good enough. Expression Atlas is a better alternative presented by EBI.
 
