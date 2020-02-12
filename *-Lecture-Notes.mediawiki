@@ -1,0 +1,4 @@
+February 11th 2020 Lecture:
+* Knit your Rmd on the command line to make sure it knits, not in Rstudio
+* Thresholded method (Only look at strong signal) vs Non-thresholded method (Both Strong & Weak signal) for gene set enrichment
+* Corrected p values instead of p values
