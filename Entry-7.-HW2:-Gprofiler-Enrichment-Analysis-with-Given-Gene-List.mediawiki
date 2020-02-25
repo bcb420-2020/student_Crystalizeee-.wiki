@@ -65,7 +65,7 @@ Definitely the term has narrowed down from "Immune response" to a more specific 
 
 This looks like a CD8+ cytotoxic T effector cell gene expression set to me. 
 
-===5.Bonus: In which pathway is TFEC (ensembl gene id:ENSG00000105967) annotated and its associated term? ===
+===5. Bonus: In which pathway is TFEC (ensembl gene id:ENSG00000105967) annotated and its associated term? ===
 
 Back to 1 to 20000 term size, I can find Response to Stimulus (GO:0050896), Response to Stress (GO:0006950), Cellular Response to Stimulus (GO:0051716), and Positive Regulation to Biological Process (GO:0048518). 
 
