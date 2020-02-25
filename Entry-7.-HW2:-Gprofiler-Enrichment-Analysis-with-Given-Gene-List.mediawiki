@@ -48,17 +48,17 @@ For Wikipathways, it is ''' Allograft Rejection. '''
 ===2. Number of genes in Geneset and Query Genes in Geneset ===
 
 GO:BP Immune Response has 2286 genes in the term, and the query had 280 genes and the query genes in the term was 280
-
+<br><br>
 
 REAC Immune System has 2146 genes in the term, and the query had 239 genes and the query genes in the term was 203.
-
+<br><br>
 
 WP Allograft Rejection has 88 genes in the term, and the query had 180 genes and the query genes in the term was 31.
-
+<br><br>
 ===3. Result from Genesets between 5 and 200 genes in Size===
 
 Now the top GO:BP term is '''Response to IFN gamma''', top REAC term is '''Immunoregulatory Interactions between a Lymphoid and a Non-Lymphoid Cell''', and top WP term is still '''Allograft Rejection'''.
-
+<br><br>
 Definitely the term has narrowed down from "Immune response" to a more specific and informative term.
 
 ===4. The 4 ovarian cancer expression subtypes the list represents. ===
