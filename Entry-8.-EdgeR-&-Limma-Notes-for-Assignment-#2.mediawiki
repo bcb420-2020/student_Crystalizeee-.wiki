@@ -32,11 +32,7 @@ Took me a long time to figure out what design matrix was doing
 
 === 1. So what is a design matrix ===
 
-For GO:BP, it is ''' immune response '''.
-<br>
-For Reactome, it is ''' Immune System. '''
-<br> 
-For Wikipathways, it is ''' Allograft Rejection. '''
+
 
 ===2. Rough Intuition about how linear regression and quasi-likelihood test can extract the differentially expressed genes. ===
 
@@ -45,14 +41,11 @@ For Wikipathways, it is ''' Allograft Rejection. '''
 
 ===3. How to use Limma and edgeR for my samples? ===
 
-Now the top GO:BP term is '''Response to IFN gamma''', top REAC term is '''Immunoregulatory Interactions between a Lymphoid and a Non-Lymphoid Cell''', and top WP term is still '''Allograft Rejection'''.
-<br><br>
-Definitely the term has narrowed down from "Immune response" to a more specific and informative term.
 
 
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
-
+<br><br>
 The biggest lesson I've got from learning these statistical concepts is that it is better to make use of all the resources you have, and paramount to find a person to teach if you are completely blind to certain concepts. For me that is statistics, which I have took no courses on. Trying to figure out what limma and edgeR do in differential gene expression analysis took me a whole day on my own without any progress.
 <br><br>
 Seek as much help as possible!
