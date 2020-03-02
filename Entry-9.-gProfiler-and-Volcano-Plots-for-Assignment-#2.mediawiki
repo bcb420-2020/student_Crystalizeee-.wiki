@@ -56,7 +56,7 @@ One new functionality I've realized about R is that we can understand the what i
 <br><br>
 By this way, I have realized this function actually just implements R's base function <code> plot() </code> in the background, with some added functions. I also found where this function gets its x axis and y-axis data from the linear fit object.
 <br><br>
-By probing the inner tapestry of this function, I was able to write my own <code> plot() </code> and also label my gene of interest using <code> grep() </code>.
+By probing the inner tapestry of this function, I was able to write my own <code> plot() </code> to generate the volcano plot and also label my gene of interest using <code> grep() </code> and </code> points() </code>.
 <br><br>
 Based on this experience, I hope to learn more about how R is really implemented, although I know it is in C. More specifically, I am aiming to create my own S4 object in R and write a simple package that has function using programming language other than R.
 
