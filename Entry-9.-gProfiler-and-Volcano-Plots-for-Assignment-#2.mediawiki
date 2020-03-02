@@ -1,0 +1,63 @@
+__TOC__
+
+
+<div style="padding:5px; border:1px solid #000000; background-color:#c7fbff; font-size:100%;">
+<div style="font-size:100%;">
+<div class = "time-estimate">
+'''Time estimated:''' 
+NA;   
+'''taken:'''
+6h;   
+'''start & end date:'''
+2020-02-26 ~ 2020-03-01
+'''reason: '''
+gProfiler is harder than I thought.
+</div>
+<hr>
+<!-- ============================  -->
+
+
+<font size = 10> <b>Objectives:</b><br /> </font>
+* Read the gProfiler paper in 2019
+* Understand its algorithm
+* Figure out how to generate volcano plots
+</div>
+<!-- ============================  -->
+
+
+<hr>
+
+
+<font size = 30>'''Procedure/Progress''' </font>
+
+=== 1. How does g:GOSt work? ===
+
+
+
+===2. Functionalities of gProfiler ===
+
+
+
+
+===3. How to generate volcano plots with just R base functionalities? ===
+
+
+
+<hr>
+<b><font size = 30>'''Conclusion/Results''' </font></b>
+<br><br>
+Sort of surprised me when I can reduce the term size to get totally different results in gProfiler. And I've realized many of the package functions are implemented in base R functions, although some may be implemented in a different language like python, C++.
+<br><br>
+Again seek as much help as possible!
+
+<hr>
+
+
+<font size = "4">'''References'''</font>
+
+<hr>
+<references />
+
+
+
+{{CC-BY}}
