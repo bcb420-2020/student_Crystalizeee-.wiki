@@ -55,9 +55,9 @@ Again seek as much help as possible!
 
 <font size = "4">'''References'''</font>
 
-<hr>
-<references />
 
+<references />
+</div
 
 
 {{CC-BY}}
