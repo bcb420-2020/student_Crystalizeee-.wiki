@@ -32,18 +32,33 @@ gProfiler is harder than I thought.
 
 === 1. How does g:GOSt work? ===
 
-g:GOSt performs the functional analysis of individual or multiple gene lists.<ref> Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). Nucleic Acids Research, 47(W1). doi: 10.1093/nar/gkz369 </ref> It uses the well established cumulative hypergeometric test, also known as Fisher's exact test. It tests whether the sample you have is enriched specifically for certain geneset, so that this cannot be just explained by random sampling. 
+g:GOSt performs the functional analysis of individual or multiple gene lists.<ref name="gost"> Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). Nucleic Acids Research, 47(W1). doi: 10.1093/nar/gkz369 </ref> It uses the well established cumulative hypergeometric test, also known as Fisher's exact test. It tests whether the sample you have is enriched specifically for certain geneset, so that this cannot be just explained by random sampling. 
 <br><br>
-The key part of this algorithm is the genesets, or annotations. gProfiler uses genesets from GO, KEGG, Reactome, and many other well established data sources that update regularly.<ref> Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). Nucleic Acids Research, 47(W1). doi: 10.1093/nar/gkz369 </ref>
+The key part of this algorithm is the genesets, or annotations. gProfiler uses genesets from GO, KEGG, Reactome, and many other well established data sources that update regularly.<ref name="gost"/>
 
 ===2. Functionalities of gProfiler ===
 
-
-
+gProfiler has many functions, including g:GOSt, g:Convert, g:Orth, and g:SNPense.
+<br><br>
+g:GOSt is explained above. 
+<br><br>
+g:Convert maps the 40 different types of identifiers obtained from Ensembl Biomart to Ensembl gene identifiers (ENSG). 
+<br><br>
+g:Orth maps the gene identifiers to ENSG identifers to find the corresponding orthologous gene information for the target species.
+<br><br>
+g:SNPense allows the users to map a list of human SNP rs-codes to gene names, to receive chromosomal coordinates and predicted variant effects.
 
 ===3. How to generate volcano plots with just R base functionalities? ===
 
-
+I was using the <code> volcanoPlot() </code> function of limma package to generate the volcano plot with specific gene marked. It turned out it did not have the optional parameter to mark the specific gene.
+<br><br>
+One new functionality I've realized about R is that we can understand the what is happening with the function behind the scene by typing the function name without the parenthesis in the console window, like by just typing <code> volcanoPlot </code> without the parenthesis.
+<br><br>
+By this way, I have realized this function actually just implements R's base function <code> plot() </code> in the background, with some added functions. I also found where this function gets its x axis and y-axis data from the linear fit object.
+<br><br>
+By probing the inner tapestry of this function, I was able to write my own <code> plot() </code> and also label my gene of interest using <code> grep() </code>.
+<br><br>
+Based on this experience, I hope to learn more about how R is really implemented, although I know it is in C. More specifically, I am aiming to create my own S4 object in R and write a simple package that has function using programming language other than R.
 
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
