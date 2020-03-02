@@ -32,7 +32,9 @@ gProfiler is harder than I thought.
 
 === 1. How does g:GOSt work? ===
 
-
+g:GOSt performs the functional analysis of individual or multiple gene lists.<ref> Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). Nucleic Acids Research, 47(W1). doi: 10.1093/nar/gkz369 </ref> It uses the well established cumulative hypergeometric test, also known as Fisher's exact test. It tests whether the sample you have is enriched specifically for certain geneset, so that this cannot be just explained by random sampling. 
+<br><br>
+The key part of this algorithm is the genesets, or annotations. gProfiler uses genesets from GO, KEGG, Reactome, and many other well established data sources that update regularly.<ref> Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). Nucleic Acids Research, 47(W1). doi: 10.1093/nar/gkz369 </ref>
 
 ===2. Functionalities of gProfiler ===
 
