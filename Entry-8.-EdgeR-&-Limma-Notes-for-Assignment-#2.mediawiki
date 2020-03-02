@@ -9,7 +9,7 @@ NA;
 '''taken:'''
 8h;   
 '''start & end date:'''
-2020-02-26 ~ 2020-03-01
+2020-02-26 ~ 2020-03-02
 '''reason: '''
 Took me a long time to figure out what design matrix was doing
 </div>
@@ -32,15 +32,25 @@ Took me a long time to figure out what design matrix was doing
 
 === 1. So what is a design matrix ===
 
-
-
+Design matrix is the matrix that assigns the specific level of the independent variables, i.e. factors in R terminology to each of the samples you have. 
+<br><br>
+If you see in R, it is a matrix marked with 1s and 0s. R uses this matrix to generate a linear model for each of gene you have in the matrix for each of the samples. Then R uses these linear regression equations between different factors (i.e. treatment cycle 3 vs treatment cycle1 in my case) to perform the statistical test.
+<br><br>
+It is important to have replications for each conditions you are trying to compare against. This is well explained in the following [https://www.biostars.org/p/74155/ post].
+<br><br>
 ===2. Rough Intuition about how linear regression and quasi-likelihood test can extract the differentially expressed genes. ===
 
 
+Linear regression, as I mentioned above, compares between the linear regression equations in the same gene between different samples with specified factors to get a statistical conclusion. 
+<br><br>
+For quasi-likelihood test, the paper says it uses negative binomial generalized linear model but with F-tests instead of likelihood ratio tests, which gives a stricter error rate control.<ref> Chen, Y., Lun, A. T. L., & Smyth, G. K. (2016). From reads to genes to pathways: differential expression analysis of RNA-Seq experiments using Rsubread and the edgeR quasi-likelihood pipeline. F1000Research, 5, 1438. doi: 10.12688/f1000research.8987.1 </ref> To be honest, I really know not much about statistics. But this seems to be an improvement over normal NB generalized linear model. I am planning to take statistics course more next school year in order to continue in this field.
 
 
 ===3. How to use Limma and edgeR for my samples? ===
 
+For limma-trend, generate the model matrix that explains the factors involved in your samples. Then create the linear fit using lmfit() function. Finally, create the contrast matrix, run contrast.fit(), and do empirical bayes on the fit model to derive at your results.
+
+For edgeR, generate the same model matrix, use glmQLFit() to generate the fit model. Then do the same steps: create contrast matrix, run contrast.fit(), and do empirical bayes on the fit model to derive at the results.
 
 
 <hr>
