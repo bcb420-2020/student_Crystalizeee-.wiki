@@ -65,7 +65,7 @@ Seek as much help as possible!
 
 <font size = "4">'''References'''</font>
 
-<hr>
+
 <references />
 </div>
 
