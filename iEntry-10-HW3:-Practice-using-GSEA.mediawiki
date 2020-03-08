@@ -41,17 +41,18 @@ Took some time to figure out which gmt file to use
 
 ===4. Questions about each of the Genesets ===
 
-```a. What is its pvalue, ES, NES and FDR associated with it.```
+'''a. What is its pvalue, ES, NES and FDR associated with it.'''
+<br><br>
 
+<br><br>
+'''b. How many genes in its leading edge?'''
+<br><br>
 
+<br><br>
+'''c. What is the top gene associated with this geneset.'''
+<br><br>
 
-```b. How many genes in its leading edge?```
-
-
-```c. What is the top gene associated with this geneset.```
-
-
-
+<br><br>
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
 <br><br>
