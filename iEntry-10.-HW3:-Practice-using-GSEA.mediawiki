@@ -75,9 +75,12 @@ The top gene set returned for Immunoreactive subtype is '''Hallmark Interferon a
 <br><br>
 
 '''b. How many genes in its leading edge?'''
-<br><br>
-
+<br>
 So first of all, '''leading edge subset''' of a gene set is the subset of members that contribute most to the ES. For a positive ES, the leading edge subset is the set of members that appear in the ranked list prior to the peak score. For a negative ES, it is the set of members that appear subsequently to the peak score.
+<br><br>
+So to get the number of genes in the leading edge, the only way I've found so far is by doing leading edge analysis with the gene sets you are interested in. If you ctrl+f '''# members in signal''' on the link presented above, you can find one way of finding the number of genes in the leading edge subset. 
+<br><br>
+The number I found for Epithelial Mesenchymal Transition is 110, and for Interferon Alpha Response is 66.
 
 <br><br>
 '''c. What is the top gene associated with this geneset.'''
@@ -89,7 +92,7 @@ So first of all, '''leading edge subset''' of a gene set is the subset of member
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
 <br><br>
-
+Got introduced to how to use GSEA, although I still have lots to learn.
 
 <hr>
 
