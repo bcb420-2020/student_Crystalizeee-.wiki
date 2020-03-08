@@ -1,0 +1,70 @@
+__TOC__
+
+
+<div style="padding:5px; border:1px solid #000000; background-color:#c7fbff; font-size:100%;">
+<div style="font-size:100%;">
+<div class = "time-estimate">
+'''Time estimated:''' 
+NA;   
+'''taken:'''
+2h;   
+'''start & end date:'''
+2020-03-07
+'''reason: '''
+Took some time to figure out which gmt file to use
+</div>
+<hr>
+<!-- ============================  -->
+
+
+<font size = 10> <b>Objectives:</b><br /> </font>
+* Learn how to use GSEA
+</div>
+<!-- ============================  -->
+
+
+<hr>
+
+
+<font size = 30>'''Procedure/Progress''' </font>
+
+===1. Explain the reasons for using each of the above parameters. ===
+
+
+===2.  What is the top gene set returned for the Mesenchymal sub type? ===
+
+
+
+===3. What is the top gene set returned for the Immunoreactive subtype? ===
+
+
+
+===4. Questions about each of the Genesets ===
+
+```a. What is its pvalue, ES, NES and FDR associated with it.```
+
+
+
+```b. How many genes in its leading edge?```
+
+
+```c. What is the top gene associated with this geneset.```
+
+
+
+<hr>
+<b><font size = 30>'''Conclusion/Results''' </font></b>
+<br><br>
+
+
+<hr>
+
+
+<font size = "4">'''References'''</font>
+
+
+<references />
+</div>
+
+
+{{CC-BY}}
