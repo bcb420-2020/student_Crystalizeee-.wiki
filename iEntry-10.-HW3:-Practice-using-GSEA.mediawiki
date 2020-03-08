@@ -1,0 +1,102 @@
+__TOC__
+
+
+<div style="padding:5px; border:1px solid #000000; background-color:#c7fbff; font-size:100%;">
+<div style="font-size:100%;">
+<div class = "time-estimate">
+'''Time estimated:''' 
+NA;   
+'''taken:'''
+3h;   
+'''start & end date:'''
+2020-03-07
+'''reason: '''
+Took some time to figure out which gmt file to use & understanding GSEA from guides and paper
+</div>
+<hr>
+<!-- ============================  -->
+
+
+<font size = 10> <b>Objectives:</b><br /> </font>
+* Learn how to use GSEA
+* Read the GSEA paper
+</div>
+<!-- ============================  -->
+
+
+<hr>
+
+
+<font size = 30>'''Procedure/Progress''' </font>
+
+===0. GSEA ===
+
+Performed a GSEA preranked analysis using the following [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk mesenchymal vs immuno ranked list] and [http://download.baderlab.org/EM_Genesets/February_01_2020/Human/symbol/Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt?fbclid=IwAR3LvuO7qB523EMqHbQPT-sm-ko6DvvTf4ICSJYgLn-sc9G7bVXRxDcMj1A following genesets file] in Dr. Bader's lab homepage from February 1st, 2020 containing GO BP, no IEA, and pathways. <br><br>
+The parameters were maximum geneset size of 200, minimum geneset size of 15, gene set permutation of 1000, enrichment statistics of weighted, Collapse/Remap to gene symbols to No_Collapse, 
+<br><br>
+===1. Explain the reasons for using each of the above parameters. ===
+<br>
+[https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideTEXT.htm#_GSEAPreranked_Page Link to the GSEA User Guide]
+<br><br>
+
+* '''The maximum and minimum gene set sizes''' used for this analysis were 15 and 200. Such numbers were chosen because it was recommended on the assignment. In general, gene sets with sizes that are too large may interfere the analysis by including very general terms like "Immune System", whereas gene sets with sizes that are too small suggest that they are not sufficiently curated. This resulted in filtering out '''12926/18362 gene sets'''.
+
+* '''Enrichment statistics option''' of weighted uses p = 1 for enrichment score calculation. So to calculate the enrichment score, GSEA walks down the ranked list of genes increasing a running-sum statistics when a gene is in the gene set and decreasing it when it is not. The enrichment score is the maximum deviation from zero encountered during that walk. This parameter affects the running-sum statistics used for the analysis.
+
+* '''Number of permutations''' gives the number of geneset permutations to perform in assessing the statistical significance of the enrichment score. GSEA recommends 1000.
+
+* '''Collapse/Remap to gene symbols''' was selected to be "No_Collapse", because the ranked list had its native feature identifers.
+
+===2.  What is the top gene set returned for the Mesenchymal sub type? ===
+
+The top gene set returned for Mesenchymal sub type is '''Hallmark Epithelial Mesenchymal Transition'''.
+
+===3. What is the top gene set returned for the Immunoreactive subtype? ===
+
+The top gene set returned for Immunoreactive subtype is '''Hallmark Interferon alpha response'''.
+
+
+===4. Questions about each of the Genesets ===
+
+'''a. What is its p-value, ES, NES and FDR associated with it.'''
+<br><br>
+
+* '''Enrichment Score''' reflects the degree to which a gene set is overrepresented at the top or bottom of a ranked list of genes.
+
+* '''Normalized Enrichment Score''' divides the enrichment score by the mean of the ESs against all permutations of the dataset.
+
+* '''False discovery rate''' is the estimated probability that a gene set with a given NES represents a false positive finding.
+
+* '''Nominal p-value''' estimates the statistical significance of the enrichment score for a single gene set. 
+
+* For mesenchymal subtype '''Hallmark Epithelial Mesenchymal Transition''', the nominal p-value and FDR q-value were both 0. The Enrichment Score (ES) was 0.86, and Normalized Enrichment Score (NES) was 2.66. 
+
+* For immunoreactive subtype '''Hallmark Interferon alpha response''', the nominal p-value and FDR q-value were both 0. The Enrichment Score (ES) was -0.859, and Normalized Enrichment Score (NES) was -3.06. 
+<br><br>
+
+'''b. How many genes in its leading edge?'''
+<br><br>
+
+
+
+<br><br>
+'''c. What is the top gene associated with this geneset.'''
+<br><br>
+
+<br><br>
+<hr>
+<b><font size = 30>'''Conclusion/Results''' </font></b>
+<br><br>
+
+
+<hr>
+
+
+<font size = "4">'''References'''</font>
+
+
+<references />
+</div>
+
+
+{{CC-BY}}
