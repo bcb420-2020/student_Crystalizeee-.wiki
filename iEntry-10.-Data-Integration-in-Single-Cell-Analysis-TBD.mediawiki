@@ -38,8 +38,26 @@ There are many factors that tunnel into this batch effect, such as different cel
 <br><br>
 
 To deal with underlying batch effect as well as to identify shared subpopulation between many samples, Seurat's lab in NYU has developed "anchor"-based data integration method.
+<br><br>
 
-To overcome the batch effect, Seurat's lab has took an approach where they first jointly reduce the dimensionality of both datasets using diagonalized canonical correlation analysis, then apply L2-normalization to the canonical correlation vectors.
+To overcome the batch effect, Seurat's lab has took an approach where they first jointly reduce the dimensionality of both datasets using diagonalized canonical correlation analysis, then apply L2-normalization to the canonical correlation vectors. Next then Seurat searches for mutual nearest neighbors in this shared low-dimensional representation, refer this resulting cell pairs as anchors. 
+<br><br>
+The expectation is that cells in non-overlapping populations should participate in anchors, which is why it is critical to obtain an accurate set of anchors. This is why Seurat's lab decided to use shared nearest neighbor graphs, where the similarity between two cells is assessed by the overlap in their local neighborhoods.
+<br><br>
+This measure effectively pools neighbor info across many cells, and thus makes the result robust to aberrant connections in the anchor pairs.
+<br><br>
+Moreover, Seurat's lab also filters out the anchors whose correspondence is not supported based on the original untransformed data.
+<br><br>
+These are the steps involved in integration of different single cell data. The pair of datasets is referred as the "reference" and "query" dataset.
+<br>
+* Identification and Scoring of anchors between pairs of datasets using diagonal CCA, L2 normalization, MNN, shared nearest neighbors, correspondence on the original untransformed data
+* Creation of Batch Vector, which is the difference in expression profiles between two cells in each anchor
+* Apply transformation (correction vector) that represents a weighted average across multiple batch vectors to each cell in the query dataset -> The weights are determined by two components: a cell similarity score, computed individually for each cell in the dataset, and the anchor score, computed once for each anchor.
+* Here the cell similarity score is defined as the distance between each query cell and its k nearest anchors in principal component space, prioritizing anchors representing a similar biological state. Thus cells in same local neighborhood will share similar correction vectors.
+* Combine the corrected query expression matrix with the original reference dataset and use this for integrated downstream analysis such as dimensionality reduction and clustering.
+
+
+===2. Statistical Analysis ===
 
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
