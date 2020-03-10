@@ -31,9 +31,15 @@ Chose this paper to discuss because it is my current interest.
 
 ===1. Summary ===
 
-So one of the biggest challenges in the current single cell technology is how to account for batch effects between different samples, which the expression of genes in one batch differs systematically from another batch. There are many factors that tunnel into this batch effect, such as different cell dissociation and handling protocols, library-preparation technologies, sequencing platforms, as well as biological variations between biological replicates.<ref>Haghverdi, L., Lun, A. T., Morgan, M. D., & Marioni, J. C. (2018). Batch effects in single-cell RNA-sequencing data are corrected by matching mutual nearest neighbors. Nature Biotechnology, 36(5), 421-427. https://doi.org/10.1038/nbt.4091</ref> Such differences mask the real signal of the data.
+So one of the biggest challenges in the current single cell technology is how to account for batch effects between different samples, which the expression of genes in one batch differs systematically from another batch. 
+<br><br>
+
+There are many factors that tunnel into this batch effect, such as different cell dissociation and handling protocols, library-preparation technologies, sequencing platforms, as well as biological variations between biological replicates.<ref>Haghverdi, L., Lun, A. T., Morgan, M. D., & Marioni, J. C. (2018). Batch effects in single-cell RNA-sequencing data are corrected by matching mutual nearest neighbors. Nature Biotechnology, 36(5), 421-427. https://doi.org/10.1038/nbt.4091</ref> Such differences mask the real signal of the data.
+<br><br>
 
 To deal with underlying batch effect as well as to identify shared subpopulation between many samples, Seurat's lab in NYU has developed "anchor"-based data integration method.
+
+To overcome the batch effect, Seurat's lab has took an approach where they first jointly reduce the dimensionality of both datasets using diagonalized canonical correlation analysis, then apply L2-normalization to the canonical correlation vectors.
 
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
