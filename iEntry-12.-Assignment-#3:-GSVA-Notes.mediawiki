@@ -81,7 +81,11 @@ the genes and their expression levels
 <br><br>
 
 <hr>
+<b><font size = 30>'''Conclusion/Results''' </font></b>
+<br><br>
+I wish to understand the general statistics used here, like what is KS-ranked test exactly.
 
+<hr>
 
 <font size = "4">'''References'''</font>
 
