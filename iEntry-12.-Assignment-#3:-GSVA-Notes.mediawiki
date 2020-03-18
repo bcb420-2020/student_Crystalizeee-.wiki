@@ -1,48 +1,95 @@
-Notes from GSVA package vignette
+__TOC__
 
+
+<div style="padding:5px; border:1px solid #000000; background-color:#c7fbff; font-size:100%;">
+<div style="font-size:100%;">
+<div class = "time-estimate">
+'''Time estimated:''' 
+NA;   
+'''taken:'''
+1h;   
+'''start & end date:'''
+2020-03-18
+'''reason: '''
+Understand what GSVA is doing!
+</div>
+<hr>
+<!-- ============================  -->
+
+
+<font size = 10> <b>Objectives:</b><br /> </font>
+* Figure out what GSVA is doing
+* Figure out the difference between GSVA and GSEA
+</div>
+<!-- ============================  -->
+
+
+<hr>
+
+
+<font size = 30>'''Procedure/Progress''' </font>
+
+=== 1. Notes from GSVA Vignette ===
+
+<br>
 GSVA package implements a non parametric unsupervised method for assessing gene set enrichment (GSE) in
 gene expression microarray and RNA seq data.
-
+<br><br>
 In contrast to most GSE methods, GSVA performs a change in coordinate systems, transforming the data from
 a gene by sample matrix to a gene set by sample matrix, and thereby allow for the evaluation of
 pathway enrichment for each sample.
-
+<br><br>
 This transformation is done without the use of a phenotype, thus facilitating open ended analysis
 in a pathway centric manner
-
+<br><br>
 GSEA is a...
 Method designed to assess the concerted (joint) behavior of functionally related genes forming a set,
 between two well-defined groups of samples.
 Because it does not rely on a "gene list" of interest but on the entire ranking of genes,
 GSEA has been shown to provide greater sensitivity to find gene expression changes of small magnitude
 that operate coordinately in specific sets of functionally related genes.
-
+<br><br>
 GSVA allows the assessment of the underlying pathway activity variation by transforming the gene by
 sample matrix into a gene set by sample matrix without the a priori knowledge of the experimental
 design, which is both non-parametric and unsupervised, and bypasses the conventional approach
 of explicity modeling phenotypes within enrichment scoring algorithms.
-
+<br><br>
 The focus is therefore placed on the relative enrichment of pathways across the sample space rather
 than the absolte enrichment with respect to a phenotype.
-
+<br><br>
 Permits the use of traditional analytical methods such as classification, survival analysis,
 clustering, and correlation analysis in a pathway focused manner
-
+<br><br>
 Also allows sample-wise comparisons between pathways and other complex data types such as miRNA,
 binding data, CNV, SNPs.
-
+<br><br>
 However, for case-control experiments, or data with a moderate to small sample size (<30), other
 GSE methods that explicitly include the phenotype in their model are more likely to provide
 greater statistical power to detect functional enrichment.
-
+<br><br>
 The two main inputs for GSVA are a matrix of normalized expression values for p genes by n samples,
 and a collection of gene sets
-
+<br><br>
 1. Kernel estimation of the cumulative density function (kcdf) and Gaussian and Poisson Kernels of
 the genes and their expression levels
-
+<br><br>
 2. Expression-level statistic is rank ordered for each sample
-
+<br><br>
 3. For every gene set, KS-like rank statistics is calculated.
-
+<br><br>
 4. GSVA enrichment score is either the diff between the two sums or the maximum deviation from zero.
+<br><br>
+
+<hr>
+
+
+<font size = "4">'''References'''</font>
+
+
+<references />
+
+</div>
+
+
+{{CC-BY}}
+
