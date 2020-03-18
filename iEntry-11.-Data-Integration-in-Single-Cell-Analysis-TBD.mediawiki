@@ -19,7 +19,7 @@ Chose this paper to discuss because it is my current interest.
 
 <font size = 10> <b>Objectives:</b><br /> </font>
 * Summarize the paper "Comprehensive Integration of Single-Cell Data" <ref> Stuart, T., Butler, A., Hoffman, P., Hafemeister, C., Papalexi, E., Mauck, W. M., Hao, Y., Stoeckius, M., Smibert, P., & Satija, R. (2019). Comprehensive Integration of Single-Cell Data. Cell, 177(7), 1888-1902.e21. https://doi.org/10.1016/j.cell.2019.05.031 </ref>
-* Explain the statistical algorithms used and the rationale for their usages.
+* Understand how Seurat v3's integration anchor does its merging roughly
 </div>
 <!-- ============================  -->
 
@@ -56,14 +56,11 @@ These are the steps involved in integration of different single cell data. The p
 * Here the cell similarity score is defined as the distance between each query cell and its k nearest anchors in principal component space, prioritizing anchors representing a similar biological state. Thus cells in same local neighborhood will share similar correction vectors.
 * Combine the corrected query expression matrix with the original reference dataset and use this for integrated downstream analysis such as dimensionality reduction and clustering.
 
-
-===2. Statistical Analysis ===
-
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
 <br><br>
 
-
+My next goal is to understand the statistics behind these algorithms, step by step.
 <hr>
 
 
