@@ -33,7 +33,7 @@ Understand what GSVA is doing!
 
 <br>
 GSVA package implements a non parametric unsupervised method for assessing gene set enrichment (GSE) in
-gene expression microarray and RNA seq data.
+gene expression microarray and RNA seq data.<ref>Hänzelmann, S., Castelo, R., & Guinney, J. (2013). GSVA: gene set variation analysis for microarray and RNA-Seq data. BMC Bioinformatics, 14(1), 7. https://doi.org/10.1186/1471-2105-14-7</ref>
 <br><br>
 In contrast to most GSE methods, GSVA performs a change in coordinate systems, transforming the data from
 a gene by sample matrix to a gene set by sample matrix, and thereby allow for the evaluation of
