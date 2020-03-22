@@ -1,0 +1,74 @@
+__TOC__
+
+
+<div style="padding:5px; border:1px solid #000000; background-color:#c7fbff; font-size:100%;">
+<div style="font-size:100%;">
+<div class = "time-estimate">
+'''Time estimated:''' 
+NA;   
+'''taken:'''
+1.5h;   
+'''start & end date:'''
+2020-03-21
+'''reason: '''
+Understand what GSEA is doing!
+</div>
+<hr>
+<!-- ============================  -->
+
+
+<font size = 10> <b>Objectives:</b><br /> </font>
+* Figure out what GSEA is doing
+* Figure out the difference between GSVA and GSEA
+</div>
+<!-- ============================  -->
+
+
+<hr>
+
+
+<font size = 30>'''Procedure/Progress''' </font>
+
+=== 1. Notes from GSEA Paper ===
+
+<br>
+Goal of GSEA is to go beyond the common approach of focusing on handful of genes at the top and bottom of the ranked list, which have the following problems.<ref>Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillette, M. A., Paulovich, A., Pomeroy, S. L., Golub, T. R., Lander, E. S., & Mesirov, J. P. (2005). Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences, 102(43), 15545-15550. https://doi.org/10.1073/pnas.0506580102</ref>
+<br><br>
+(i) After correcting for multiple hypothesis testing, no individual genes may meet the threshold for statistical significance. This exactly happened to me in assignment #2.
+<br><br>
+(ii) Alternatively, one may be left with a long list of statistically significant genes without any unifying biological theme. And thus interpreting may be ad hoc and being dependent on a biologist's area of expertise.
+<br><br>
+(iii) Single-gene analysis can miss important effects on pathways. 20% increase on genes in a specific pathway maybe more important than 20 fold change in a single gene.
+<br><br>
+To tackle these problems, GSEA determine whether members of a gene set S tend to occur toward the top or bottom of the ranked gene list, rather than being randomly distributed throughout L.
+<br><br>
+GSEA expects the sets related to the phenotypic distribution will tend to show the latter distribution.
+<br><br>
+''' 3 Key Elements of the GSEA Method '''
+(i) Calculate Enrichment Score that reflects the degree to which a set S is overrepresented at the extremes (top or bottom) of the entire ranked list L. -> Calculated by walking down the list L, increasing a running-sum statistic when we encounter a gene in S and decreasing it when we encounter genes not in S. 
+<br><br>
+The magnitude of the increment depends on the correlation of the gene with the phenotype. <- I am not too sure about this part.
+<br><br>
+The enrichment score is the maximum deviation from zero encountered in the random walk, which corresponds to a weighted Kolmogorov-Smirnov-like statistics.
+<br><br>
+(ii) Estimation of Significance Level of ES
+<br><br>
+
+
+<hr>
+<b><font size = 30>'''Conclusion/Results''' </font></b>
+<br><br>
+I wish to understand the general statistics used here, like what is KS-ranked test exactly.
+
+<hr>
+
+<font size = "4">'''References'''</font>
+
+
+<references />
+
+</div>
+
+
+{{CC-BY}}
+
