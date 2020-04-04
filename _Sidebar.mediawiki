@@ -5,7 +5,7 @@
 '''Coursework'''
 <br>
 * [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Entry-1.-Docker Docker Setup]
-* [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Entry-2.-Basic-Course-Prep Basic Course Prep]
+* [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Entry-2.-Basic-Course-Prep Basic Course Prep & Plagarism]
 * [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Entry-3.-R-Basics-&-Bioinformatics-Basics R & Bioinformatics Basics]
 * [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Entry-4.-How-I-chose-the-Dataset-for-Assignment-%231 Assignment #1 Using GEO to choose Relevant Datasets]
 * [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Entry-5.-Data-Pre-Processing-Notes Assignment #1 Data Pre-Processing]
