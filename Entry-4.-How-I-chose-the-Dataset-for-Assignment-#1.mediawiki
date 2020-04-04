@@ -7,7 +7,7 @@ __TOC__
 '''Time estimated:''' 
 NA;   
 '''taken:'''
-8h;   
+2h;   
 '''start & end date:'''
 2020-02-01
 '''reason: '''
