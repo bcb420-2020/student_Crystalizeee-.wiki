@@ -32,21 +32,21 @@ NA;
 
 === 1. GEO Paper ===
 
-* Citation to the Paper <ref> Wadi, L., Meyer, M., Weiser, J., Stein, L. D., & Reimand, J. (2016). Impact of outdated gene annotations on pathway enrichment analysis. Nature Methods, 13(9), 705–706. doi: 10.1038/nmeth.3963  </ref>
-* 
+* Citation to the Paper <ref> Tanya Barrett-Stephen Wilhite-Pierre Ledoux-Carlos Evangelista-Irene Kim-Maxim Tomashevsky-Kimberly Marshall-Katherine Phillippy-Patti Sherman-Michelle Holko-Andrey Yefanov-Hyeseung Lee-Naigong Zhang-Cynthia Robertson-Nadezhda Serova-Sean Davis-Alexandra Soboleva - Nucleic Acids Research - 2012  </ref>
 
 
 === 2. GEO2R paper ===
 
-* Citation to the Paper <ref> Robinson, M. D., & Oshlack, A. (2010). A scaling normalization method for differential expression analysis of RNA-seq data. Genome Biology, 11(3). doi: 10.1186/gb-2010-11-3-r25 </ref>
-*
+* Citation to the Paper <ref> Clough, E., & Barrett, T. (2016). The Gene Expression Omnibus Database. Methods in Molecular Biology Statistical Genomics, 93–110. doi: 10.1007/978-1-4939-3578-9_5 </ref>
 
 
 
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
 <br><br>
-All 3 papers were very interesting, and worth coming back to for further learnings.
+
+
+
 <hr>
 
 
