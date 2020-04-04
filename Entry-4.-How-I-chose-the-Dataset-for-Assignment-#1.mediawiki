@@ -28,13 +28,56 @@ NA;
 
 <font size = 30>'''Procedure/Progress''' </font>
 
-=== 1. So what is a design matrix ===
+=== R Commands used to probe the NCBI GEO data set related to T cells ===
+
+As an aspiring immunologist, I am especially interested in all aspects of T cells. T cells are special cells in immune system that orchestrate all sorts of immune related processes. They also have the ability to directly kill cells expressing stress molecules or presenting foreign antigens on the MHC class I molecules, which are ubiquitously expressed in all cells.
+<br><br>
+To probe data set pertaining to T cells, the following command was used.
+<br><br>
+<source lang = "R">
+library(GEOmetadb)
+sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
+             " gse.submission_date,",
+             " gse.supplementary_file",
+             "FROM",
+             "  gse JOIN gse_gpl ON gse_gpl.gse=gse.gse",
+             "  JOIN gpl ON gse_gpl.gpl=gpl.gpl",
+             "WHERE",
+             "  gse.submission_date > '2010-01-01' AND",
+             "  gse.title LIKE '%T cell%' AND", 
+             "  gpl.organism LIKE '%Homo sapiens%' AND",
+             "  gpl.title LIKE '%HiSeq%' ",
+             "  ORDER BY gse.submission_date DESC",sep=" ")
+
+rs <- dbGetQuery(con,sql)
+View(rs)
+head(rs)[,1:4]
+</source>
+And this was the result of <code> head(rs)[,1:4] </code>.
+<br><br>
+<source lang = "R">
+
+> head(rs)[,1:4]
+                                                                                                                 title       gse                            title.1 submission_date
+1                        Transcriptome analysis of CD8+ T cells from healthy controls and patients wth CD46 deficiency GSE119918 Illumina HiSeq 3000 (Homo sapiens)      2018-09-13
+2                                           Analysis of transcriptomes of healthy donor and CD46 deficient CD8 T cells GSE119919 Illumina HiSeq 3000 (Homo sapiens)      2018-09-13
+3 Single cell transcriptomes of replicatively cellular senescenct cells and ionizing radiation induced senescent cells GSE119807 Illumina HiSeq 2000 (Homo sapiens)      2018-09-11
+4                                                                            H3K4me1 ChIP-seq analysis in Jurkat cells GSE119439 Illumina HiSeq 4000 (Homo sapiens)      2018-09-04
+5                                                                                    CROP-Seq in Primary Human T Cells GSE119450 Illumina HiSeq 4000 (Homo sapiens)      2018-09-04
+6                                                             Gene exression in single T cells across division states. GSE119139 Illumina HiSeq 4000 (Homo sapiens)      2018-08-28
+
+
+> dim(rs)
+[1] 313   5
+</source>
+
+So I just had to quickly scroll down 313 entries which is not too much considering how fast the mouse can scroll, to choose a dataset of interest. Of course, there can be better ways to look for specific datasets but that would entail me learning SQL commands.
 
 
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
 <br><br>
-
+This package is awesome!
 <hr>
 
 
