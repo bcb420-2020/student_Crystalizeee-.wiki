@@ -22,7 +22,9 @@
 
 '''Literature Notes'''
 <br>
+* [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Literature-Notes-on-GEO2R-and-GEO Papers on GEO and GEO2R]
 * [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Literature-Notes-on-Data-Pre-Processing Papers on Data Pre-Processing of RNA seq]
+
 
 '''Insights'''
 <br>
