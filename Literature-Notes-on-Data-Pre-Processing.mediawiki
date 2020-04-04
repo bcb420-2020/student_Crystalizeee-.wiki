@@ -8,8 +8,8 @@ __TOC__
 NA;   
 '''taken:'''
 4h;   
-'''start & end date:'''
-2020-02-03
+'''started & ended date:'''
+2020-02-01 ~ 02-02
 '''reason: '''
 
 </div>
@@ -32,28 +32,56 @@ NA;
 
 === 1. Outdated Gene Annotations' Impact Paper ===
 
-Counts per million is a normalization method that multiplies each gene by N/10^6 where N is the number of fragments sequences in the library. This accounts for library size differences between samples. 
-<br><br>
-Genes that are expressed in only few of the samples are discarded as well, i.e. absent gene expression in most of the samples, as they provide very little evidence for differential expression.
-<br><br>
+* Citation to the Paper <ref> Wadi, L., Meyer, M., Weiser, J., Stein, L. D., & Reimand, J. (2016). Impact of outdated gene annotations on pathway enrichment analysis. Nature Methods, 13(9), 705–706. doi: 10.1038/nmeth.3963  </ref>
+* The use of outdated resources analyzed from ~3,900 publications surveyed in 2015 has shown that outdated software only captured 26% of the biological pathways compared to current software.
+* Pathway analysis assesses the statistical enrichment of biological processes and pathways in a given gene list from pathway databases like GO.
+* The Glioblastoma pathway annotation figure (Fig 1e) sort of shocked me in how the majority of the pathways popping up were from 2016 rather than 2010 when the analysis was done.
+
 
 
 === 2. Trimmed Mean of M Values paper ===
 
-Trimmed mean of M values is another way to normalize the samples based on data set. The premise here is that most genes are not differentially expressed. This normalization factor is derived from trimmed log fold changes M and trimmed absolute intensity A. By default, 30% of M is trimmed and 5% of A is trimmed. Then log2 normalization is done.
+* Citation to the Paper <ref> Robinson, M. D., & Oshlack, A. (2010). A scaling normalization method for differential expression analysis of RNA-seq data. Genome Biology, 11(3). doi: 10.1186/gb-2010-11-3-r25 </ref>
+* Aim of normalization is remove systematic technical effects that occur in the data to ensure technical bias has minimal impact on the results
+* Splicing variants and SNPs can be detected through sequencing the transcriptome -> opportunity to interrogate allele-specific expression and RNA editing
+* Most RNA-seq analysis methods typically standardize data between samples by scaling the number of reads in a given lane or library to a common value across all sequenced libraries in the experiment
+** Observed counts for a gene with a mean that includes a factor for the total number of reads
+** Squared root of scaled counts -> use the total number of observed tags
+** Beta binomial model -> use the total number of observed tags
+** Log transformation of gene length-normalized count data and standard microarray techniques (quantile normalization and moderated t-statistics)
+** Normalization of read counts by virtual length of the gene -> number of unique 270-mers in exonic sequence and the total number of reads
+
+
+* Trimmed mean of M values is another way to normalize the samples based on data set. The premise here is that most genes are not differentially expressed. This normalization factor is derived from trimmed log fold changes M and trimmed absolute intensity A. By default, 30% of M is trimmed and 5% of A is trimmed. Then log2 normalization is done.
 <br><br>
-EdgeR, the package to analysis differential gene expression, assumes that mean gene expression level vs pooled gene-level variance models the negative binomial distribution. Fortunately, my data did follow this distribution.
-<br><br>
-I am definitely going to take more statistics course next school year.
+Again, I need statistics.
 
 === 3. Normalization Comparison Paper ===
 
-
+* Citation to the Paper <ref> Abbas-Aghababazadeh, F., Li, Q., & Fridley, B. L. (2018). Comparison of normalization approaches for gene expression studies completed with high-throughput sequencing. Plos One, 13(10). doi: 10.1371/journal.pone.0206312 </ref>
+* Many methods have been developed that not only provide accurate measurements of transcript abundance, but also improved transcriptional start site mapping, gene fusion detection, small RNA profiling, investigation of alternative splicing or novel exons, and allele specific expression
+* Issues reported in the completion of large scale transcriptomic studies
+** Technical variation
+*** Diff in library prep across samples
+*** Sequencing error
+*** Mapping and annotation bias
+*** Sequencing composition and similarity
+*** Gene Length
+*** Sequencing Depth
+** Sequencing Bias
+** Mapping bias
+* Experimental design thus critical for the completion of accurate and non-biased studies.
+* Also needs to assess for unknown or "latent" effects
+* Categories of Normalization Methods to correct the technical biases for RNA-Seq Data
+** Library Size
+** Across Sample
+** Gene Length
+* Did not really get most of the paper afterwards, but would be really helpful to come back to this when I have the proper knowledge to understand.
 
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
 <br><br>
-I need statistics.
+All 3 papers were very interesting, and worth coming back to for further learnings.
 <hr>
 
 
