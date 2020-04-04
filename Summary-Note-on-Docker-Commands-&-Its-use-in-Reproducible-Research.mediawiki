@@ -62,6 +62,8 @@ sudo docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio name_
 
 </source>
 
+Also, this [https://benmarwick.github.io/UW-eScience-docker-for-reproducible-research/#18 link] is particularly useful! 
+
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
 <br><br>
