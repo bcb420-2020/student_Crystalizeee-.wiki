@@ -1,0 +1,79 @@
+__TOC__
+
+
+<div style="padding:5px; border:1px solid #000000; background-color:#c7fbff; font-size:100%;">
+<div style="font-size:100%;">
+<div class = "time-estimate">
+'''Time estimated:''' 
+NA;   
+'''taken:'''
+1h;   
+'''start & end date:'''
+2020-04-04
+'''reason: '''
+
+</div>
+<hr>
+<!-- ============================  -->
+
+
+<font size = 10> <b>Objectives:</b><br /> </font>
+* Summarize the Docker commands learnt so that it can be re-used to produce reproducible research in computational biology
+</div>
+<!-- ============================  -->
+
+
+<hr>
+
+
+<font size = 30>'''Procedure/Progress''' </font>
+
+=== Useful Docker Commands ===
+
+<source lang = "bash">
+
+1. List Images
+sudo docker image ls
+
+2. List all running Containers
+sudo docker ps -a
+
+3. Run the Image (i.e. create a container for the image)
+sudo docker run -e PASSWORD=changeit --rm -p 8787:8787 name_of_image:tag
+
+4. Commit the Container to the Specified Image with Tag
+sudo docker commit name_of_container name_of_image:tag
+
+5. Stop container from running
+sudo docker stop name_of_container
+
+6. Remove the Image with tag
+sudo docker rm name_of_image:tag
+
+7. Pull the Image with tag from docker hub
+sudo docker pull name_of_image:tag 
+
+8. Move the files in your computer directory to the docker directory
+sudo docker cp path_to_file_in_current_computer name_of_container:path_to_directory_in_the_container
+
+9. Run your R script against the image with tag -> Amazing for reproducible research!
+sudo docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio name_of_image:tag /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A3_DongHan.Rmd',output_file='/home/rstudio/projects/name_of_html.html')" > processing_output_filename
+
+
+</source>
+
+<hr>
+<b><font size = 30>'''Conclusion/Results''' </font></b>
+<br><br>
+One day, I shall also create my own docker image and put it to the docker hub.
+<hr>
+
+
+<font size = "4">'''References'''</font>
+
+
+<references />
+</div>
+
+
+{{CC-BY}}
