@@ -31,12 +31,75 @@ NA;
 
 === 1. Running GSEA from R notebook (Rmd) ===
 
+<source lang = "R">
+run.gsea <- function(rnk_file, analysis_name){
+  gsea_jar <-  "/home/bioc/rstudio/GSEA_4.0.2/gsea-cli.sh"
+  # java_version <-  11
+  run_gsea = FALSE
+  
+  # Checking if ran already
+  check.if.ran <- paste(analysis_name, ".GseaPreranked", sep = "")
+  char.dir <- dir()
+  if(!any(grepl(pattern = check.if.ran, x = char.dir))){
+    run_gsea = TRUE
+  }
+  
+  setwd("~")
+  working_dir = getwd()
+  rnk_file = rnk_file
+  analysis_name = analysis_name
 
+  if(run_gsea){
+  
+  command <- paste( gsea_jar,  "GSEAPreRanked -gmx", dest_gmt_file, "-rnk" ,file.path(working_dir,rnk_file), 
+                   "-collapse false -nperm 1000 -scoring_scheme weighted -rpt_label ",analysis_name,
+                   "-plot_top_x 120 -rnd_seed 12345  -set_max 200 -set_min 15 -zip_report false -out" ,
+                   working_dir, " > gsea_output.txt",sep=" ")
+  
+  system(command)
+  }
+
+}
+</source>
+To be honest, running GSEA from the notebook was not as hard as I thought, when I followed Ruth's code posted on the discussion board.
+<br><br>
+I have added a "check.if.ran" conditional so that this function does not run if the GSEA result has already been obtained once and is in the working directory.
+<br><br>
+I have not yet completed comprehending Ruth's bash code yet, since right now R code alone is really causing me headaches. But learning bash code would be a necessary toolset to any computational biologists. 
+<br><br>
+I have changed the -plot_top_x parameter to 120, just for my own convenience to see as many enrichment plots as possible.
+
+=== 2. Loading GSEA Images ran from Notebook ===
+
+<source lang = "R">
+get.4.characteristic.pics <- function(gsea.result, geneset.patterns){
+  
+  setwd("~")
+  set.gsea.pic.directory(gsea.result)
+  pictures <- dir()
+  indexes <- grepl(pattern = geneset.patterns, 
+          x = pictures)
+
+  # include_graphics(pictures[indexes])
+
+  p1 <- ggdraw() + draw_image(pictures[indexes][1], scale = 0.99)
+  p2 <- ggdraw() + draw_image(pictures[indexes][2], scale = 0.99)
+  p3 <- ggdraw() + draw_image(pictures[indexes][3], scale = 0.99)
+  p4 <- ggdraw() + draw_image(pictures[indexes][4], scale = 0.99)
+
+  plot_grid(p1, p2, p3, p4, nrow = 2, align = "hv")
+}
+
+</source>
+
+<br>
+
+So when the GSEA prerank analysis finishes running, it outputs a directory named "name_of_analysis.GseaPreranked" followed up with random numbers. This random number cannot be predicted. To load images from specific GSEA analysis directly ran from notebook, i just used dir() function coupled with regex commands to access this specific GSEA directory. Then, again by using dir() coupled with regex commands, I gained access to the specific pictures of the directory. I used cowplot's draw_image function to load the image into R markdown.
 
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
 <br><br>
-I feel like the biggest difference between GSEA and GSVA is that GSVA tries get the relative enrichment between samples whereas GSEA can still stand by itself as in GSEA can estimate the enrichment of the gene set in just one sample.
+I now feel pretty confident in R and R markdown, after 3 projects.
 <hr>
 
 <font size = "4">'''References'''</font>
