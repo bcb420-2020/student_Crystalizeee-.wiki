@@ -30,21 +30,39 @@ NA;
 
 <font size = 30>'''Procedure/Progress''' </font>
 
-=== 1. GEO Paper ===
+=== 1. GEO2R Paper ===
 
-* Citation to the Paper <ref> Tanya Barrett-Stephen Wilhite-Pierre Ledoux-Carlos Evangelista-Irene Kim-Maxim Tomashevsky-Kimberly Marshall-Katherine Phillippy-Patti Sherman-Michelle Holko-Andrey Yefanov-Hyeseung Lee-Naigong Zhang-Cynthia Robertson-Nadezhda Serova-Sean Davis-Alexandra Soboleva - Nucleic Acids Research - 2012  </ref>
+* Citation to the Paper <ref> Barrett, T., Wilhite, S. E., Ledoux, P., Evangelista, C., Kim, I. F., Tomashevsky, M., … Soboleva, A. (2012). NCBI GEO: archive for functional genomics data sets—update. Nucleic Acids Research, 41(D1). doi: 10.1093/nar/gks1193</ref>
+* GEO stands for Gene Expression Omnibus
+** International public repository for high throughput microarray and next-gen seq functional genomic data sets submitted by research community
+* Next gen seq data is exploding
+* Sample records are indexed as a disticnt entry type in the GEO DataSets DB
+* There is even a GEO2R Web Application that uses GEO2R Bioconductor Package as a backend [https://www.ncbi.nlm.nih.gov/geo/geo2r/ GEO2R]
 
-
-=== 2. GEO2R paper ===
+=== 2. GEO paper ===
 
 * Citation to the Paper <ref> Clough, E., & Barrett, T. (2016). The Gene Expression Omnibus Database. Methods in Molecular Biology Statistical Genomics, 93–110. doi: 10.1007/978-1-4939-3578-9_5 </ref>
-
+* Some of the specific functionalities presented
+** Retrieving a specific GEO record
+** Quick search using keywords
+** Advanced search using structured queries and filters
+** Programmatic search
+** Query with a nucleotide sequence
+** Dataset analysis tools
+*** Find genes
+*** Compare 2 sets of samples
+*** Cluster heatmaps
+*** Experiment design and value distribution
+** GEO Profiles analysis tools
+** Analysis with GEO2R
+** Genome Track Data Visualization
+** Download of GEO Data
 
 
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
 <br><br>
-
+GEO is an awesome database for bioinformaticians and wet lab scientists.
 
 
 <hr>
