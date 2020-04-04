@@ -1,1 +1,48 @@
-to be filled
+__TOC__
+
+
+<div style="padding:5px; border:1px solid #000000; background-color:#c7fbff; font-size:100%;">
+<div style="font-size:100%;">
+<div class = "time-estimate">
+'''Time estimated:''' 
+NA;   
+'''taken:'''
+8h;   
+'''start & end date:'''
+2020-02-01
+'''reason: '''
+
+</div>
+<hr>
+<!-- ============================  -->
+
+
+<font size = 10> <b>Objectives:</b><br /> </font>
+* Learn how to use GEOmetadb package to search for NCBI GEO data of interest
+</div>
+<!-- ============================  -->
+
+
+<hr>
+
+
+<font size = 30>'''Procedure/Progress''' </font>
+
+=== 1. So what is a design matrix ===
+
+
+<hr>
+<b><font size = 30>'''Conclusion/Results''' </font></b>
+<br><br>
+
+<hr>
+
+
+<font size = "4">'''References'''</font>
+
+
+<references />
+</div>
+
+
+{{CC-BY}}
