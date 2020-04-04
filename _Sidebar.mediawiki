@@ -13,6 +13,7 @@
 * [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Entry-9.-gProfiler-and-Volcano-Plots-for-Assignment-%232 Assignment #2. Gprofiler & Volcano Plots]
 * [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/iEntry-12.-Assignment-%233:-GSVA-Notes Assignment #3. GSVA]
 * [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/iEntry-13.-Assignment-%233:-GSEA-Notes Assignment #3. GSEA]
+* [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Assignment-%233:-Notes-on-Coding Assignment #3. Notes on Coding]
 * [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Summary-Note-on-Docker-Commands-&-Its-use-in-Reproducible-Research Summary on Docker Commands]
 
 '''Homework'''
