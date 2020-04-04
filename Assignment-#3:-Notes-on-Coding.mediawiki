@@ -94,7 +94,11 @@ get.4.characteristic.pics <- function(gsea.result, geneset.patterns){
 
 <br>
 
-So when the GSEA prerank analysis finishes running, it outputs a directory named "name_of_analysis.GseaPreranked" followed up with random numbers. This random number cannot be predicted. To load images from specific GSEA analysis directly ran from notebook, i just used dir() function coupled with regex commands to access this specific GSEA directory. Then, again by using dir() coupled with regex commands, I gained access to the specific pictures of the directory. I used cowplot's draw_image function to load the image into R markdown.
+So when the GSEA prerank analysis finishes running, it outputs a directory named "name_of_analysis.GseaPreranked" followed up with random numbers. 
+<br><br>
+This random number cannot be predicted. To load images from specific GSEA analysis directly ran from notebook, i just used dir() function coupled with regex commands to access this specific GSEA directory. 
+<br><br>
+Then, again by using dir() coupled with regex commands, I gained access to the specific pictures of the directory. I used cowplot's draw_image function to load the image into R markdown.
 
 <hr>
 <b><font size = 30>'''Conclusion/Results''' </font></b>
