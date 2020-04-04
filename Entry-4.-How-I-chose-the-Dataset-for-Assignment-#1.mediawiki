@@ -53,7 +53,7 @@ rs <- dbGetQuery(con,sql)
 View(rs)
 head(rs)[,1:4]
 </source>
-And this was the result of <code> head(rs)[,1:4] </code>.
+And this was the result of <code> head(rs)[,1:4] </code> and <code> dim(rs) </code>.
 <br><br>
 <source lang = "R">
 
