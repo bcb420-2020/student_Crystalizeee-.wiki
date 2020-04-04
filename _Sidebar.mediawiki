@@ -21,8 +21,8 @@
 * [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/iEntry-10.-HW3:-Practice-using-GSEA 3. GSEA Practice]
 
 '''Literature Notes'''
-
-
+<br>
+* [https://github.com/bcb420-2020/student_Crystalizeee-/wiki/Literature-Notes-on-Data-Pre-Processing Literature Notes on Data Pre-Processing of RNA seq]
 
 '''Insights'''
 <br>
